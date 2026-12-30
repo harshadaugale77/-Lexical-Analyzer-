@@ -1,0 +1,56 @@
+===== LEXICAL ANALYSIS START =====
+
+keyword : int
+Identifier : main
+Delimiter : (
+Delimiter : )
+Delimiter : {
+keyword : int
+Identifier : a
+Operator : =
+Integer Number : 10
+Lexical Error at line 5, col 14: '$'
+Delimiter : ;
+keyword : int
+Identifier : x
+Operator : =
+Octal Number : 010
+Delimiter : ;
+keyword : int
+Identifier : b
+Operator : =
+Lexical Error: Invalid octal number 09
+Delimiter : ;
+keyword : char
+Identifier : c
+Operator : =
+Lexical Error at line 8: Invalid char literal
+Delimiter : ;
+keyword : char
+Identifier : hex
+Operator : =
+Hex Number :0xab
+Delimiter : ;
+keyword : int
+Identifier : num
+Operator : =
+Binary Number : 0b1010
+Delimiter : ;
+Identifier : printf
+Delimiter : (
+String Literal : ""
+Delimiter : )
+Delimiter : ;
+Identifier : y
+Operator : =
+Integer Number : 5
+Delimiter : ;
+keyword : static
+keyword : int
+Identifier : i
+Operator : =
+Integer Number : 0
+Delimiter : ;
+Delimiter : }
+
+===== LEXICAL ANALYSIS END =====
